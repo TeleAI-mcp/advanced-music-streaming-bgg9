@@ -1,2 +1,3 @@
-# advanced-music-streaming-bgg9
-Automated issue comment bot repository
+# Advanced Music Streaming Bgg9
+
+Automated issue comment bot repository.
